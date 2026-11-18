@@ -747,7 +747,6 @@
       "album": "Today",
       "image": "/sotd/today.jpg"
     },
-    
     {
       "num": 84,
       "date": "March 25th, 2026",
@@ -811,7 +810,6 @@
       "album": "Let It Be",
       "image": "/sotd/let-it-be.jpg"
     },
-
     {
       "num": 91,
       "date": "April 1st, 2026",
@@ -1458,7 +1456,7 @@
       "title": "Dog Days",
       "artist": "Dehd",
       "album": "Poetry",
-      "image": "/sotd/poetry.jpg" 
+      "image": "/sotd/poetry.jpg"
     },
     {
       "num": 163,
@@ -1467,7 +1465,7 @@
       "title": "Sentimetal",
       "artist": "Of Lunar Flights",
       "album": "It's Gonna Feel So Good To Let It Go",
-      "image": "/sotd/its-gonna-feel-so-good-to-let-it-go.jpg" 
+      "image": "/sotd/its-gonna-feel-so-good-to-let-it-go.jpg"
     },
     {
       "num": 164,
@@ -1476,7 +1474,7 @@
       "title": "intellectual greed",
       "artist": "brakence",
       "album": "hypochondriac",
-      "image": "/sotd/hypochondriac.jpg" 
+      "image": "/sotd/hypochondriac.jpg"
     },
     {
       "num": 165,
@@ -1485,7 +1483,7 @@
       "title": "Me, Myself & I",
       "artist": "Oliver Tree",
       "album": "Ugly Is Beautiful",
-      "image": "/sotd/ugly-is-beautiful.jpg" 
+      "image": "/sotd/ugly-is-beautiful.jpg"
     },
     {
       "num": 166,
@@ -1494,7 +1492,7 @@
       "title": "Your Cat",
       "artist": "Slaughter Beach, Dog",
       "album": "Motorcycle.jpg",
-      "image": "/sotd/motorcycle.jpg" 
+      "image": "/sotd/motorcycle.jpg"
     },
     {
       "num": 167,
@@ -1503,12 +1501,12 @@
       "title": "Bleach Temple",
       "artist": "Turnstile",
       "album": "Nonstop Feeling",
-      "image": "/sotd/nonstop-feeling.jpg" 
+      "image": "/sotd/nonstop-feeling.jpg"
     },
     {
       "num": 168,
       "date": "June 17th, 2026",
-       "year": 2022,
+      "year": 2022,
       "title": "Leader of the Pack",
       "artist": "Wunderhorse",
       "album": "Cub",
@@ -1516,7 +1514,7 @@
     },
     {
       "num": 169,
-      "date": "June 18th, 2026", 
+      "date": "June 18th, 2026",
       "year": 1978,
       "title": "Ghost Song",
       "artist": "Jim Morrison, The Doors",
@@ -1525,7 +1523,7 @@
     },
     {
       "num": 170,
-      "date": "June 19th, 2026", 
+      "date": "June 19th, 2026",
       "year": 2020,
       "title": "Parasite Eve",
       "artist": "Bring Me The Horizon",
@@ -1534,7 +1532,7 @@
     },
     {
       "num": 171,
-      "date": "June 20th, 2026", 
+      "date": "June 20th, 2026",
       "year": 2003,
       "title": "Tiny Vessels",
       "artist": "Death Cab for Cutie",
@@ -1543,7 +1541,7 @@
     },
     {
       "num": 172,
-      "date": "June 21st, 2026", 
+      "date": "June 21st, 2026",
       "year": 1997,
       "title": "Paranoid Android",
       "artist": "Radiohead",
@@ -1552,7 +1550,7 @@
     },
     {
       "num": 173,
-      "date": "June 22nd, 2026", 
+      "date": "June 22nd, 2026",
       "year": 2014,
       "title": "Ain't It Funny",
       "artist": "Danny Brown",
@@ -1561,7 +1559,7 @@
     },
     {
       "num": 174,
-      "date": "June 23rd, 2026", 
+      "date": "June 23rd, 2026",
       "year": 1975,
       "title": "That's The Way Of The World",
       "artist": "Earth, Wind, & Fire",
@@ -1570,7 +1568,7 @@
     },
     {
       "num": 175,
-      "date": "June 24th, 2026", 
+      "date": "June 24th, 2026",
       "year": 2018,
       "title": "SIRENS [FEAT. J.I.D]",
       "artist": "Denzel Curry, J.I.D",
@@ -1578,8 +1576,8 @@
       "image": "/sotd/taboo.jpg"
     },
     {
-      "num": 176, 
-      "date": "June 25th, 2026", 
+      "num": 176,
+      "date": "June 25th, 2026",
       "year": 2026,
       "title": "God (with current joys & never goodbye)",
       "artist": "matt proxy, current joys, never goodbye",
@@ -1588,7 +1586,7 @@
     },
     {
       "num": 177,
-      "date": "June 26th, 2026", 
+      "date": "June 26th, 2026",
       "year": 1987,
       "title": "Here Comes a Regular",
       "artist": "The Replacements",
@@ -1597,7 +1595,7 @@
     },
     {
       "num": 178,
-      "date": "June 27th, 2026", 
+      "date": "June 27th, 2026",
       "year": 2013,
       "title": "The Night I Drove Alone",
       "artist": "Citizen",
@@ -1606,7 +1604,7 @@
     },
     {
       "num": 179,
-      "date": "June 28th, 2026", 
+      "date": "June 28th, 2026",
       "year": 2016,
       "title": "Rainbow Wine",
       "artist": "The Buttertones",
@@ -1615,7 +1613,7 @@
     },
     {
       "num": 180,
-      "date": "June 29th, 2026", 
+      "date": "June 29th, 2026",
       "year": 1996,
       "title": "Popular",
       "artist": "Nada Surf",
@@ -1624,7 +1622,7 @@
     },
     {
       "num": 181,
-      "date": "June 30th, 2026", 
+      "date": "June 30th, 2026",
       "year": 2025,
       "title": "So Hard",
       "artist": "Trophy Wife",
@@ -1633,16 +1631,16 @@
     },
     {
       "num": 182,
-      "date": "July 1st, 2026", 
+      "date": "July 1st, 2026",
       "year": 2025,
-       "title": "Townies",
+      "title": "Townies",
       "artist": "Wednesday",
       "album": "Bleeds",
-      "image": "/sotd/bleeds.jpg"      
+      "image": "/sotd/bleeds.jpg"
     },
     {
       "num": 183,
-      "date": "July 2nd, 2026", 
+      "date": "July 2nd, 2026",
       "year": 1973,
       "title": "Papa Hooper's Barrel House Groove",
       "artist": "Jiro Inagaki & His Soul Media",
@@ -1651,7 +1649,7 @@
     },
     {
       "num": 184,
-      "date": "July 3rd, 2026", 
+      "date": "July 3rd, 2026",
       "year": 2019,
       "title": "Honey Bee",
       "artist": "Foxtide",
@@ -1660,7 +1658,7 @@
     },
     {
       "num": 185,
-      "date": "July 4th, 2026", 
+      "date": "July 4th, 2026",
       "year": 1959,
       "title": "Dream Lover",
       "artist": "Bobby Darin",
@@ -1669,7 +1667,7 @@
     },
     {
       "num": 186,
-      "date": "July 5th, 2026", 
+      "date": "July 5th, 2026",
       "year": 2015,
       "title": "RUN (feat. Chaz Bundick & ScHoolboy Q)",
       "artist": "Tyler, The Creator, Chaz Bundick, ScHoolboy Q",
@@ -1678,7 +1676,7 @@
     },
     {
       "num": 187,
-      "date": "July 6th, 2026", 
+      "date": "July 6th, 2026",
       "year": 2017,
       "title": "I Ran Away",
       "artist": "The Buttertones",
@@ -1687,7 +1685,7 @@
     },
     {
       "num": 188,
-      "date": "July 7th, 2026", 
+      "date": "July 7th, 2026",
       "year": 1975,
       "title": "Lying Eyes",
       "artist": "Eagles",
@@ -1696,7 +1694,7 @@
     },
     {
       "num": 189,
-      "date": "July 8th, 2026", 
+      "date": "July 8th, 2026",
       "year": 1964,
       "title": "Too Much Monkey Business",
       "artist": "The Kinks",
@@ -1705,7 +1703,7 @@
     },
     {
       "num": 190,
-      "date": "July 9th, 2026", 
+      "date": "July 9th, 2026",
       "year": 2007,
       "title": "Hunting For Witches",
       "artist": "Bloc Party",
@@ -1714,7 +1712,7 @@
     },
     {
       "num": 191,
-      "date": "July 10th, 2026", 
+      "date": "July 10th, 2026",
       "year": 1994,
       "title": "Burnout",
       "artist": "Green Day",
@@ -1723,7 +1721,7 @@
     },
     {
       "num": 192,
-      "date": "July 11th, 2026", 
+      "date": "July 11th, 2026",
       "year": 2010,
       "title": "Runaway Baby",
       "artist": "Bruno Mars",
@@ -1732,7 +1730,7 @@
     },
     {
       "num": 193,
-      "date": "July 12th, 2026", 
+      "date": "July 12th, 2026",
       "year": 2000,
       "title": "Man Overboard",
       "artist": "blink-182",
@@ -1741,7 +1739,7 @@
     },
     {
       "num": 194,
-      "date": "July 13th, 2026", 
+      "date": "July 13th, 2026",
       "year": 2021,
       "title": "I Must Apologize",
       "artist": "PinkPanthress",
@@ -1750,7 +1748,7 @@
     },
     {
       "num": 195,
-      "date": "July 14th, 2026", 
+      "date": "July 14th, 2026",
       "year": 1976,
       "title": "Blitzkrieg Bop",
       "artist": "Ramones",
@@ -1759,7 +1757,7 @@
     },
     {
       "num": 196,
-      "date": "July 15th, 2026", 
+      "date": "July 15th, 2026",
       "year": 1996,
       "title": "The Reflecting God",
       "artist": "Marilyn Manson",
@@ -1768,7 +1766,7 @@
     },
     {
       "num": 197,
-      "date": "July 16th, 2026", 
+      "date": "July 16th, 2026",
       "year": 2013,
       "title": "Freaking Out",
       "artist": "Choir Vandals",
@@ -1777,7 +1775,7 @@
     },
     {
       "num": 198,
-      "date": "July 17th, 2026", 
+      "date": "July 17th, 2026",
       "year": 2013,
       "title": "Welcome To Japan",
       "artist": "The Strokes",
@@ -1786,7 +1784,7 @@
     },
     {
       "num": 199,
-      "date": "July 18th, 2026", 
+      "date": "July 18th, 2026",
       "year": 1979,
       "title": "Nervous Breakdown",
       "artist": "Black Flag",
@@ -1795,7 +1793,7 @@
     },
     {
       "num": 200,
-      "date": "July 19th, 2026", 
+      "date": "July 19th, 2026",
       "year": 1977,
       "title": "Bodies",
       "artist": "Sex Pistols",
@@ -1804,7 +1802,7 @@
     },
     {
       "num": 201,
-      "date": "July 20th, 2026", 
+      "date": "July 20th, 2026",
       "year": 1992,
       "title": "Mrs. Robinson",
       "artist": "The Lemonheads",
@@ -1813,7 +1811,7 @@
     },
     {
       "num": 202,
-      "date": "July 21st, 2026", 
+      "date": "July 21st, 2026",
       "year": 1994,
       "title": "Come Out and Play",
       "artist": "The Offspring",
@@ -1822,7 +1820,7 @@
     },
     {
       "num": 203,
-      "date": "July 22nd, 2026", 
+      "date": "July 22nd, 2026",
       "year": 1979,
       "title": "Message In A Bottle",
       "artist": "The Police",
@@ -1831,7 +1829,7 @@
     },
     {
       "num": 204,
-      "date": "July 23rd, 2026", 
+      "date": "July 23rd, 2026",
       "year": 2013,
       "title": "Rusty (feat. Domo Genesis & Earl Sweatshirt)",
       "artist": "Tyler, The Creator",
@@ -1840,7 +1838,7 @@
     },
     {
       "num": 205,
-      "date": "July 24th, 2026", 
+      "date": "July 24th, 2026",
       "year": 1978,
       "title": "Beast Of Burden",
       "artist": "The Rolling Stones",
@@ -1849,7 +1847,7 @@
     },
     {
       "num": 206,
-      "date": "July 25th, 2026", 
+      "date": "July 25th, 2026",
       "year": 1982,
       "title": "I Got Your Number",
       "artist": "Cock Sparrer",
@@ -1858,7 +1856,7 @@
     },
     {
       "num": 207,
-      "date": "July 26th, 2026", 
+      "date": "July 26th, 2026",
       "year": 2026,
       "title": "Dine N'Dash",
       "artist": "The Strokes",
@@ -1867,7 +1865,7 @@
     },
     {
       "num": 208,
-      "date": "July 27th, 2026", 
+      "date": "July 27th, 2026",
       "year": 1984,
       "title": "Favorite Thing",
       "artist": "The Replacements",
@@ -1876,7 +1874,7 @@
     },
     {
       "num": 209,
-      "date": "July 28th, 2026", 
+      "date": "July 28th, 2026",
       "year": 2003,
       "title": "The Small Print",
       "artist": "Muse",
@@ -1885,7 +1883,7 @@
     },
     {
       "num": 210,
-      "date": "July 29th, 2026", 
+      "date": "July 29th, 2026",
       "year": 1981,
       "title": "Give The People What They Want",
       "artist": "The Kinks",
@@ -1894,7 +1892,7 @@
     },
     {
       "num": 211,
-      "date": "July 30th, 2026", 
+      "date": "July 30th, 2026",
       "year": 2017,
       "title": "Orange Peeler",
       "artist": "Horse Jumper of Love",
@@ -1903,7 +1901,7 @@
     },
     {
       "num": 212,
-      "date": "July 31st, 2026", 
+      "date": "July 31st, 2026",
       "year": 2005,
       "title": "Go It Alone",
       "artist": "Beck",
@@ -1912,7 +1910,7 @@
     },
     {
       "num": 213,
-      "date": "August 1st, 2026", 
+      "date": "August 1st, 2026",
       "year": 1986,
       "title": "Bizarre Love Triangle",
       "artist": "New Order",
@@ -1921,7 +1919,7 @@
     },
     {
       "num": 214,
-      "date": "August 2nd, 2026", 
+      "date": "August 2nd, 2026",
       "year": 2021,
       "title": "Your Clothes",
       "artist": "Jane Remover",
@@ -1930,7 +1928,7 @@
     },
     {
       "num": 215,
-      "date": "August 3rd, 2026", 
+      "date": "August 3rd, 2026",
       "year": 2005,
       "title": "The Hand That Feeds",
       "artist": "Nine Inch Nails",
@@ -1939,7 +1937,7 @@
     },
     {
       "num": 216,
-      "date": "August 4th, 2026", 
+      "date": "August 4th, 2026",
       "year": 2003,
       "title": "Feeling This",
       "artist": "blink-182",
@@ -1948,7 +1946,7 @@
     },
     {
       "num": 217,
-      "date": "August 5th, 2026", 
+      "date": "August 5th, 2026",
       "year": 2020,
       "title": "Until I Bleed Out",
       "artist": "The Weeknd",
@@ -1957,7 +1955,7 @@
     },
     {
       "num": 218,
-      "date": "August 6th, 2026", 
+      "date": "August 6th, 2026",
       "year": 1994,
       "title": "Some",
       "artist": "Built To Spill",
@@ -1966,7 +1964,7 @@
     },
     {
       "num": 219,
-      "date": "August 7th, 2026", 
+      "date": "August 7th, 2026",
       "year": 2026,
       "title": "Is It In My Brain?",
       "artist": "Citizen",
@@ -1975,7 +1973,7 @@
     },
     {
       "num": 220,
-      "date": "August 8th, 2026", 
+      "date": "August 8th, 2026",
       "year": 2013,
       "title": "Safe and Sound",
       "artist": "Capital Cities",
@@ -1984,7 +1982,7 @@
     },
     {
       "num": 221,
-      "date": "August 9th, 2026", 
+      "date": "August 9th, 2026",
       "year": 2019,
       "title": "Sunday Night",
       "artist": "Winterbourne",
@@ -1993,7 +1991,7 @@
     },
     {
       "num": 222,
-      "date": "August 10th, 2026", 
+      "date": "August 10th, 2026",
       "year": 1980,
       "title": "Live Fast Die Young",
       "artist": "Circle Jerks",
@@ -2002,7 +2000,7 @@
     },
     {
       "num": 223,
-      "date": "August 11th, 2026", 
+      "date": "August 11th, 2026",
       "year": 1980,
       "title": "What I Like About You",
       "artist": "The Romantics",
@@ -2011,7 +2009,7 @@
     },
     {
       "num": 224,
-      "date": "August 12th, 2026", 
+      "date": "August 12th, 2026",
       "year": 2017,
       "title": "Saved By A Waif",
       "artist": "Alvvays",
@@ -2020,7 +2018,7 @@
     },
     {
       "num": 225,
-      "date": "August 13th, 2026", 
+      "date": "August 13th, 2026",
       "year": 2004,
       "title": "Set Phasers To Stun",
       "artist": "Taking Back Sunday",
@@ -2029,7 +2027,7 @@
     },
     {
       "num": 226,
-      "date": "August 14th, 2026", 
+      "date": "August 14th, 2026",
       "year": 2001,
       "title": "Fuck You.......That's Why",
       "artist": "Smut Peddlers",
@@ -2038,7 +2036,7 @@
     },
     {
       "num": 227,
-      "date": "August 15th, 2026", 
+      "date": "August 15th, 2026",
       "year": 2007,
       "title": "The Carpal Tunnel Of Love",
       "artist": "Fall Out Boy",
@@ -2047,7 +2045,7 @@
     },
     {
       "num": 228,
-      "date": "August 16th, 2026", 
+      "date": "August 16th, 2026",
       "year": 1998,
       "title": "Title Theme",
       "artist": "Koji Kondo",
@@ -2056,7 +2054,7 @@
     },
     {
       "num": 229,
-      "date": "August 17th, 2026", 
+      "date": "August 17th, 2026",
       "year": 2005,
       "title": "My Heroine",
       "artist": "Silverstein",
@@ -2065,7 +2063,7 @@
     },
     {
       "num": 230,
-      "date": "August 18th, 2026", 
+      "date": "August 18th, 2026",
       "year": 1976,
       "title": "Judy Is a Punk",
       "artist": "Ramones",
@@ -2074,7 +2072,7 @@
     },
     {
       "num": 231,
-      "date": "August 19th, 2026", 
+      "date": "August 19th, 2026",
       "year": 2013,
       "title": "Orange Julius",
       "artist": "Joyce Manor",
@@ -2083,7 +2081,7 @@
     },
     {
       "num": 232,
-      "date": "August 20th, 2026", 
+      "date": "August 20th, 2026",
       "year": 1981,
       "title": "Filler",
       "artist": "Minor Threat",
@@ -2092,7 +2090,7 @@
     },
     {
       "num": 233,
-      "date": "August 21st, 2026", 
+      "date": "August 21st, 2026",
       "year": 2021,
       "title": "Okay, You Can Be Tigers, But No Crashing",
       "artist": "Newfound Interest in Connecticut",
@@ -2101,7 +2099,7 @@
     },
     {
       "num": 234,
-      "date": "August 22nd, 2026", 
+      "date": "August 22nd, 2026",
       "year": 2025,
       "title": "Life Is A Movie",
       "artist": "Vundabar",
@@ -2110,7 +2108,7 @@
     },
     {
       "num": 235,
-      "date": "August 23rd, 2026", 
+      "date": "August 23rd, 2026",
       "year": 1974,
       "title": "Autumn Leaves",
       "artist": "Chet Baker",
@@ -2858,11 +2856,11 @@
     {
       "num": 317,
       "date": "November 14th, 2026",
-      "year": "2006",
-      "title": "Miss Murder",
-      "artist": "AFI",
-      "album": "DECEMBERUNDERGROUND",
-      "image": "/sotd/decemberunderground.jpg"
+      "year": "2009",
+      "title": "Anywhere but Here",
+      "artist": "Mayday Parade",
+      "album": "Anywhere but Here",
+      "image": "/sotd/anywhere-but-here.jpg"
     },
     {
       "num": 318,
@@ -2872,14 +2870,34 @@
       "artist": "Orbit",
       "album": "Libido Speedway",
       "image": "/sotd/libido-speedway.jpg"
+    },
+    {
+      "num": 319,
+      "date": "November 16th, 2026",
+      "year": "2026",
+      "title": "kodak moment reprise",
+      "artist": "Jane Remover",
+      "album": "Frailty (Deluxe)",
+      "image": "/sotd/frailty-deluxe.jpg"
+    },
+    {
+      "num": 320,
+      "date": "November 17th, 2026",
+      "year": "2006",
+      "title": "Miss Murder",
+      "artist": "AFI",
+      "album": "DECEMBERUNDERGROUND",
+      "image": "/sotd/decemberunderground.jpg"
+    },
+    {
+      "num": 321,
+      "date": "November 18th, 2026",
+      "year": "2002",
+      "title": "You Know How I Do",
+      "artist": "Taking Back Sunday",
+      "album": "Tell All Your Friends",
+      "image": "/sotd/tell-all-your-friends.jpg"
     }
-
-    
-
-
-
-
-
 
 
 
