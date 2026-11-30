@@ -2892,12 +2892,112 @@
     {
       "num": 321,
       "date": "November 18th, 2026",
-      "year": "2002",
-      "title": "You Know How I Do",
+      "year": "1972",
+      "title": "Getting In Tune",
+      "artist": "The Who",
+      "album": "Who's Next",
+      "image": "/sotd/whos-next.jpg"
+    },
+    {
+      "num": 322,
+      "date": "November 19th, 2026",
+      "year": "2001",
+      "title": "Undercovers On",
+      "artist": "Rival Schools",
+      "album": "United By Fate",
+      "image": "/sotd/united-by-fate.jpg"
+    },
+    {
+      "num": 323,
+      "date": "November 20th, 2026",
+      "year": "1999",
+      "title": "Falling Away From Me",
+      "artist": "Korn",
+      "album": "Issues",
+      "image": "/sotd/issues.jpg"
+    },
+    {
+      "num": 324,
+      "date": "November 21st, 2026",
+      "year": "2019",
+      "title": "Are You The One",
+      "artist": "Basement",
+      "album": "Be Here Now / Are You The One",
+      "image": "/sotd/are-you-the-one.jpg"
+    },
+    {
+      "num": 325,
+      "date": "November 22nd, 2026",
+      "year": "2017",
+      "title": "Third Degree",
+      "artist": "Movements",
+      "album": "Feel Something",
+      "image": "/sotd/feel-something.jpg"
+    },
+    {
+      "num": 326,
+      "date": "November 23rd, 2026",
+      "year": "2025",
+      "title": "Forgiveness",
+      "artist": "L.S. Dunes",
+      "album": "Violet",
+      "image": "/sotd/violet.jpg"
+    },
+    {
+      "num": 327,
+      "date": "November 24th, 2026",
+      "year": "2006",
+      "title": "MakeDamnSure",
       "artist": "Taking Back Sunday",
-      "album": "Tell All Your Friends",
-      "image": "/sotd/tell-all-your-friends.jpg"
+      "album": "Louder Now",
+      "image": "/sotd/louder-now.jpg"
+    },
+    {
+      "num": 328,
+      "date": "November 25th, 2026",
+      "year": "1981",
+      "title": "The Last Goodbye",
+      "artist": "Agent Orange",
+      "album": "Living In Darkness",
+      "image": "/sotd/living-in-darkness.jpg"
+    },
+    {
+      "num": 329,
+      "date": "November 26th, 2026",
+      "year": "2004",
+      "title": "Number Five With A Bullet",
+      "artist": "Taking Back Sunday",
+      "album": "Where You Want To Be",
+      "image": "/sotd/where-you-want-to-be.jpg"
+    },
+    {
+      "num": 330,
+      "date": "November 27th, 2026",
+      "year": "1998",
+      "title": "Tuesday",
+      "artist": "Penfold",
+      "album": "Amateurs & Professionals",
+      "image": "/sotd/amateurs-and-professionals.jpg"
+    },
+    {
+      "num": 331,
+      "date": "November 28th, 2026",
+      "year": "2003",
+      "title": "Fight Song",
+      "artist": "The Appleseed Cast",
+      "album": "Two Conversations",
+      "image": "/sotd/two-conversations.jpg"
+    },
+    {
+      "num": 332,
+      "date": "November 29th, 2026",
+      "year": "2006",
+      "title": "Degausser",
+      "artist": "Brand New",
+      "album": "The Devil And God Are Raging Inside Me",
+      "image": "/sotd/the-devil-and-god-are-raging-inside-me.jpg"
     }
+    
 
 
 
