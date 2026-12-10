@@ -2996,6 +2996,96 @@
       "artist": "Brand New",
       "album": "The Devil And God Are Raging Inside Me",
       "image": "/sotd/the-devil-and-god-are-raging-inside-me.jpg"
+    },
+    {
+      "num": 333,
+      "date": "November 30th, 2026",
+      "year": "2019",
+      "title": "I THINK",
+      "artist": "Tyler, The Creator",
+      "album": "IGOR",
+      "image": "/sotd/igor.jpg"
+    },
+    {
+      "num": 334,
+      "date": "December 1st, 2026",
+      "year": "1995",
+      "title": "Accident Prone",
+      "artist": "Jawbreaker",
+      "album": "Dear You",
+      "image": "/sotd/dear-you.jpg"
+    },
+    {
+      "num": 335,
+      "date": "December 2nd, 2026",
+      "year": "1998",
+      "title": "Oh Messy Life",
+      "artist": "Cap'n Jazz",
+      "album": "Analphabetapolothology",
+      "image": "/sotd/analphabetapolothology.jpg"
+    },
+    {
+      "num": 336,
+      "date": "December 3rd, 2026",
+      "year": "2019",
+      "title": "Belleville",
+      "artist": "Knocked Loose",
+      "album": "A Different Shade of Blue",
+      "image": "/sotd/a-different-shade-of-blue.jpg"
+    },
+    {
+      "num": 337,
+      "date": "December 4th, 2026",
+      "year": "2006",
+      "title": "Writing On The Walls",
+      "artist": "Underoath",
+      "album": "Define The Great Line",
+      "image": "/sotd/define-the-great-line.jpg"
+    },
+    {
+      "num": 338,
+      "date": "December 5th, 2026",
+      "year": "2018",
+      "title": "Flowerchild",
+      "artist": "Citizen",
+      "album": "Live At Studio 4",
+      "image": "/sotd/live-at-studio-4.jpg"
+    },
+    {
+      "num": 339,
+      "date": "December 6th, 2026",
+      "year": "1981",
+      "title": "Hangin' Downtown",
+      "artist": "The Replacements",
+      "album": "Sorry Ma, Forgot to Take out the Trash",
+      "image": "/sotd/sorry-ma.jpg"
+    },
+    {
+      "num": 340,
+      "date": "December 7th, 2026",
+      "year": "1998",
+      "title": "I Typed For Miles",
+      "artist": "Jets To Brazil",
+      "album": "Orange Rhyming Dictionary",
+      "image": "/sotd/orange-rhyming-dictionary.jpg"
+    },
+    {
+      "num": 341,
+      "date": "December 8th, 2026",
+      "year": "1998",
+      "title": "Does It Show",
+      "artist": "Mock Orange",
+      "album": "nines & sixes",
+      "image": "/sotd/nines-and-sixes.jpg"
+    },
+    {
+      "num": 342,
+      "date": "December 9th, 2026",
+      "year": "1999",
+      "title": "What's My Age Again?",
+      "artist": "blink-182",
+      "album": "Enema Of The State",
+      "image": "/sotd/enema-of-the-state.jpg"
     }
     
 
